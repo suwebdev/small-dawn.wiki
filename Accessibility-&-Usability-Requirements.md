@@ -1,17 +1,14 @@
 ## Requirement Set Name:
-***
 
 Accessibility/Usability
 
 ## Description:
-***
 
 The site will feature a user interface that supports all user roles independent of their skill level and follows standard web accessibility best practices.
 
 ## Requirements
 
 ### Accessibility
-***
 
 * The site shall follow Section 508 and W3C standards for accessibility
 * The site shall provide consistency for common screens and features across all system components
@@ -21,7 +18,6 @@ The site will feature a user interface that supports all user roles independent 
 * Users with varying visual abilities can adjust the font size as needed
 
 ### Usability
-***
 
 * User interface is flexible and scaleable to accommodate increased or decreased screen sizes
 * Screen layout is presented in a logical order for user usage
