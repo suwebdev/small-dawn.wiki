@@ -7,6 +7,7 @@
 * knuckle down with google analytics and make sure identifying data is not being transmitted (even though it's google, so everything is)
 
 
+
 **Story:** As a user, if there are ads at all, I'd prefer they be tailored to the arts with works and materials so that I'm not distracted while reading
 
 **Estimated Size:** size
@@ -16,6 +17,7 @@
 * Use amazon associates to tailor ads, using only items related to the arts
 
 
+
 **Story:** As a content creator, I want to have some control over the color profile and content arrangement of my profile to add my own twist to the presentation of my content and/or profile.
 
 **Estimated Size:** size
@@ -23,6 +25,7 @@
 **Acceptance Criteria:**
 
 * Offer color palette presets to give users more control of their browsing experience and profile, perhaps some font changes and different content presets such as grids etc.
+
 
 
 **Story:** As a content creator, I want to be able to quickly post new content to my profile so that I can get work out right when inspiration strikes!
