@@ -4,7 +4,9 @@
 
 **Acceptance Criteria:**
 
-* knuckle down with google analytics and make sure identifying data is not being transmitted (even though it's google, so everything is)
+* Knuckle down with google analytics and make sure identifying data is not being transmitted (even though it's google, so everything is)
+
+* Add a section that lets users know what kind of data is collected and used for the sake of transparency
 
 ____
 
@@ -16,6 +18,8 @@ ____
 
 * Use amazon associates to tailor ads, using only items related to the arts
 
+* Research trending products and make sure users are shown products that may assist the process of creation
+
 ____
 
 **Story:** As a content creator, I want to have some control over the color profile and content arrangement of my profile to add my own twist to the presentation of my content and/or profile.
@@ -24,8 +28,8 @@ ____
 
 **Acceptance Criteria:**
 
-* Offer color palette presets to give users more control of their browsing experience and profile, perhaps some font changes and different content presets such as grids etc.
-
+* Offer color palette presets to give users more control of their browsing experience and profile
+* Offer different fonts for portfolios and different display settings if possible
 ___
 
 **Story:** As a content creator, I want to be able to quickly post new content to my profile so that I can get work out right when inspiration strikes!
@@ -34,5 +38,5 @@ ___
 
 **Acceptance Criteria:**
 
-* make posting the first thing a user sees on their own profile-make it obvious but not garish
-* Use a nice attention-getter for the form-default text that calls out to creative users
+* Make posting the first thing a user sees on their own profile-draw attention but not overly so
+* Use a nice attention-getter for the form-default text that calls out to users
