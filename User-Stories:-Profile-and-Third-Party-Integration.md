@@ -5,7 +5,6 @@
 **Acceptance Criteria:**
 
 * Knuckle down with google analytics and make sure identifying data is not being transmitted (even though it's google, so everything is)
-
 * Add a section that lets users know what kind of data is collected and used for the sake of transparency
 
 ____
@@ -17,7 +16,6 @@ ____
 **Acceptance Criteria:**
 
 * Use amazon associates to tailor ads, using only items related to the arts
-
 * Research trending products and make sure users are shown products that may assist the process of creation
 
 ____
