@@ -1,0 +1,34 @@
+Image Gallery User Stories
+
+Story 1:
+
+As a user I want to be able to know about new content after signing up for an account and search for old posts.
+
+Estimated Size: Unsure
+
+Acceptance criteria:
+
+The logged into users will need a notification system on their accounts that inform them of the content they missed.
+There needs to be a search bar/filter button that allows for users to search through all the posts.
+
+Story 2
+
+As an Admin I need to be able to flag content that has grammatical errors, spelling errors, broken links, and other issues.
+
+Estimated Size: Unsure
+
+Acceptance criteria:
+
+Every post needs to have an option only available to admins that let's them flag a post.
+This needs to create a notification to the content management team, letting them know that they need to double check that post.
+These notifications need to be only seen in an internal system and that system has to allow the front-end to ping the back-end.
+
+Story 3
+
+As a new visitor I need to understand how posts are organized or be able to change that organization myself.
+
+Estimated Size: Unsure
+
+Acceptance criteria:
+
+The user needs to be able to change how the posts are filter, for example newest to oldest or oldest to newest.
