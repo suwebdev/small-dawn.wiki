@@ -2,7 +2,7 @@
 
 As a user I want to be able to navigate the site without a mouse.
 
-**Estimated Size:**
+**Estimated Size:** sm
 
 **Acceptance criteria:**
 
@@ -13,7 +13,7 @@ All functionality of the site including search, content, images, and navigation 
 
 As a user wants to search images and poetry while using a screen reader.
 
-**Estimated Size:**
+**Estimated Size:** sm
 
 **Acceptance criteria:**
 
@@ -24,7 +24,7 @@ Every photo and other types of media on the site has appropriate and effectively
 
 As a user I want to be able to use the site and find poems on my iPhone and iPad.
 
-**Estimated Size:**
+**Estimated Size:** sm
 
 **Acceptance criteria:**
 
