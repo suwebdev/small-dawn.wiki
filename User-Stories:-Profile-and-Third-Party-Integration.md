@@ -1,6 +1,6 @@
 **Story:** As a user, I want to I want to know my privacy as a user is protected and that data about me is not being given away willy nilly, so that I can browse safely.
 
-**Estimated Size:** size
+**Estimated Size:** sm
 
 **Acceptance Criteria:**
 
@@ -11,7 +11,7 @@ ____
 
 **Story:** As a user, if there are ads at all, I'd prefer they be tailored to the arts with works and materials so that I'm not distracted while reading
 
-**Estimated Size:** size
+**Estimated Size:** sm/med
 
 **Acceptance Criteria:**
 
@@ -22,7 +22,7 @@ ____
 
 **Story:** As a content creator, I want to have some control over the color profile and content arrangement of my profile to add my own twist to the presentation of my content and/or profile.
 
-**Estimated Size:** size
+**Estimated Size:** lg
 
 **Acceptance Criteria:**
 
@@ -32,7 +32,7 @@ ___
 
 **Story:** As a content creator, I want to be able to quickly post new content to my profile so that I can get work out right when inspiration strikes!
 
-**Estimated Size:** size
+**Estimated Size:** md
 
 **Acceptance Criteria:**
 
