@@ -4,7 +4,7 @@ Story 1:
 
 As a user I want to be able to know about new content after signing up for an account and search for old posts.
 
-Estimated Size: Unsure
+Estimated Size: Md
 
 Acceptance criteria:
 
@@ -15,7 +15,7 @@ Story 2
 
 As an Admin I need to be able to flag content that has grammatical errors, spelling errors, broken links, and other issues.
 
-Estimated Size: Unsure
+Estimated Size: XLg
 
 Acceptance criteria:
 
@@ -27,8 +27,18 @@ Story 3
 
 As a new visitor I need to understand how posts are organized or be able to change that organization myself.
 
-Estimated Size: Unsure
+Estimated Size: Sm
 
 Acceptance criteria:
 
 The user needs to be able to change how the posts are filter, for example newest to oldest or oldest to newest.
+
+Story 4
+
+As a returning user I want a system that tells me if I have visited this article before.
+
+Estimated Size: Sm
+
+Acceptance criteria:
+
+The user needs to see an easy to understand, such as a colored marker, system that indicts when an article has been visited before
