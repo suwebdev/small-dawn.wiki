@@ -4,13 +4,15 @@
 Find Title from a specific year
 
 **Acceptance Criteria:**
-
+Esitmate
 * Search by Year publish
 * List all available poems published in a specific year.
 
 
 **Story: About Author** 
 Bio page of Featured Poets
+
+**Estimated Size:** LG
 **Acceptance Criteria:**
 
 * Information containing
@@ -25,6 +27,7 @@ Bio page of Featured Poets
 
 Read poetry from specific Author
 
+**Estimated Size:** XL
 **Acceptance Criteria:**
 
 * Enter Author's name in search
@@ -37,6 +40,7 @@ Read poetry from specific Author
 
 Find poems by Title
 
+**Estimated Size:** XL
 **Acceptance Criteria:**
 
 * Enter name of poem in a search
