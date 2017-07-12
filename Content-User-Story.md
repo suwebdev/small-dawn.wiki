@@ -1,4 +1,4 @@
-Image Gallery User Stories
+Content User Stories
 
 Story 1:
 
