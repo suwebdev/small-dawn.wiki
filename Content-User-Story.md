@@ -35,7 +35,7 @@ The user needs to be able to change how the posts are filter, for example newest
 
 Story 4
 
-As a returning user I want a system that tells me if I have visited this article before.
+As a returning account holder I want a system that tells me if I have visited this article before.
 
 Estimated Size: Sm
 
