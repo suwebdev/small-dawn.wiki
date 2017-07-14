@@ -51,3 +51,16 @@ Estimated size: Md
 Acceptance criteria:
 The site needs to connect to a poetry api and load poetry.
 The user needs to be able to find and comfortably read the poetry. 
+
+Story 6
+User Story:  Contact and About
+
+Estimate: SM
+
+Contact :
+
+As a user I want to provide feedback to the site developer if I run into any difficulties retrieving contents or leave suggestion to improve the website.
+
+About:
+
+As a user I would to read a statement defining the mission of purpose of the web page.
