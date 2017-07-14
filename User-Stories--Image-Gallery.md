@@ -1,6 +1,6 @@
 # Image Gallery User Stories 
 ## Story 1:
-As a user I want to be able to search for and sort through the image gallery so that I can find the images I want easily.
+As a user I want to be able to search for and sort through an image gallery, so that I can find images I want easily.
 
 **Estimated Size: lg**
 
