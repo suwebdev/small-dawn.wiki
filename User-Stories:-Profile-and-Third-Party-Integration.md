@@ -38,3 +38,13 @@ ___
 
 * Make posting the first thing a user sees on their own profile-draw attention but not overly so
 * Use a nice attention-getter for the form-default text that calls out to users
+___
+
+**Story:** As a user, I want to have a profile on the site!
+
+**Estimated Size:** md
+
+**Acceptance Criteria:**
+
+* Have profile templates ready to go
+* Give them to all users that register and agree to set them up?
