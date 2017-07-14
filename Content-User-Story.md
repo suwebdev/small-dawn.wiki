@@ -42,3 +42,12 @@ Estimated Size: Sm
 Acceptance criteria:
 
 The user needs to see an easy to understand, such as a colored marker, system that indicts when an article has been visited before
+
+Story 5
+As a user I want to I want be able to easily find and consume awesome poetry.
+
+Estimated size: Md
+
+Acceptance criteria:
+The site needs to connect to a poetry api and load poetry.
+The user needs to be able to find and comfortably read the poetry. 
