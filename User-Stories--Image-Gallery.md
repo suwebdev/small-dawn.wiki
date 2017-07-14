@@ -10,6 +10,7 @@ As a user I want to be able to search for and sort through the image gallery so 
 * User can search for image by name.
 * Users can sort image based on tagging system.
 * When the user sorts through images the images will synchronously update based on user input.
+* Site needs to connect to Flickr API to load images and search via Flickr database.
 
 ## Story 2
 As a user I want to be able to stylize the image gallery and to customize the look and feel of the gallery so that my gallery will fit my personal taste of aesthetics and be easy to use.
