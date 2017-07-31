@@ -35,6 +35,16 @@ The user needs to be able to change how the posts are filter, for example newest
 
 Story 4
 
+As a user I want to be able to see a clear and concise page theme/layout.
+
+Estimated Size: M
+
+Acceptance criteria:
+
+The CSS theme needs to be an easy to add and easy to follow layout that can be applied to multiple pages.
+
+Story 5
+
 As a returning account holder I want a system that tells me if I have visited this article before.
 
 Estimated Size: Sm
@@ -43,7 +53,7 @@ Acceptance criteria:
 
 The user needs to see an easy to understand, such as a colored marker, system that indicts when an article has been visited before
 
-Story 5
+Story 6
 As a user I want to I want be able to easily find and consume awesome poetry.
 
 Estimated size: Md
@@ -52,7 +62,7 @@ Acceptance criteria:
 The site needs to connect to a poetry api and load poetry.
 The user needs to be able to find and comfortably read the poetry. 
 
-Story 6
+Story 7
 User Story:  Contact and About
 
 Estimate: SM
