@@ -34,7 +34,7 @@ Site will be designed responsively and will scale effectively for increased and 
 
 As a user I want to be able to use the contact form to submit suggestions for poetry additions and possibly some of my own poetry.
 
-**Estimated Size:**
+**Estimated Size:** md
 
 **Acceptance criteria:**
 
